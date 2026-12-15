@@ -1,0 +1,40 @@
+# mandatory (opensource skill enforced)
+.env
+.env.*
+*.pem
+*.key
+.netrc
+secrets/
+credentials.json
+
+# editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.tmp
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# runtime
+/tmp/chrome-cdp.*.log
+
+# opensource skill: local-only announce draft, not repo content
+ANNOUNCE.md
+
+# auto-added by 05-ensure-gitignore.sh on 2026-06-08
+node_modules
+dist
+.next
+.env.local
+
+# session snapshots (never publish)
+.handoff/
+HANDOFF*.md
